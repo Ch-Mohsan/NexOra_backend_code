@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# Test files
+tests/
+__tests__/
+test-runner.js
+**/*.test.js
+**/*.spec.js
+
+# Temporary / development scripts
+.tmp_*
+tmp_*
+run_single_send_test.js
+
+# Local tokens / credentials
+token.txt
+token_*.txt
+user.txt
+
+# Local editor / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Runtime / debug output
+*.tmp
